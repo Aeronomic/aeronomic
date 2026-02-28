@@ -1,0 +1,11 @@
+repositories:
+
+  aeronomic-core/sjtu_drone:
+    type: git
+    url: git@github.com:Aeronomic/SJTU-Drone.git
+    version: dev
+
+  aeronomic-localization/fast_lio_ros2:
+    type: git
+    url: git@github.com:Aeronomic/FAST_LIO_ROS2.git
+    version: dev
